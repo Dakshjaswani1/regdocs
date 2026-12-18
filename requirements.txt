@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pymupdf
+sentence-transformers
+huggingface_hub
+qdrant-client
+python-dotenv
+httpx
